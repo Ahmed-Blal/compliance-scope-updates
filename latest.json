@@ -1,13 +1,13 @@
 {
  "app": "compliance-scope",
- "version": "3.4.2",
- "file": "Compliance-Scope-Setup-3.4.2.exe",
- "size": 80018714,
- "sha256": "683fc74c5c4510c6b1f59a3b1a79dd3c23da050f7de9dadb3c7380bd2570dbbe",
+ "version": "3.5.0",
+ "file": "Compliance-Scope-Setup-3.5.0.exe",
+ "size": 80076056,
+ "sha256": "80ea20dc6d047790e52d0613da59c962d9eaee449f27d6e60f27fd9160378056",
  "notes": {
-  "ar": "تحديث تلقائي من مستودع الناشر على GitHub.",
-  "en": "Automatic updates from the publisher's GitHub repository."
+  "ar": "رفع المستندات والعقود مع السجلات، واختيار مكان النسخ الاحتياطية، وموعد الرد على الشكاوى مع التنبيه، وفتح أنعم للبرنامج.",
+  "en": "Documents and contracts attached to records, choice of backup folder, complaint reply deadlines with alerts, and a smoother start."
  },
  "date": "2026-11-26",
- "sig": "dRot++HkZpaiUy0U5le/BNG55IuvIYIrzdALySS4Hkw6qruyPAmmslUWS1WtLJWr4yFbvcy+/E/H4KNB/RGzDw=="
+ "sig": "yqjWigxndGT3SEztsL/9UsvV0HtuqQu3AedjJNJmhic5VSEW3gA2QNAfC23dySj+cK4gzuB8wTIwBuxCEU4xBw=="
 }
