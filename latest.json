@@ -1,13 +1,13 @@
 {
  "app": "compliance-scope",
- "version": "3.6.0",
- "file": "Compliance-Scope-Setup-3.6.0.exe",
- "size": 81684452,
- "sha256": "88f1ce60347c2160176b8a04040953e7f54c8e4caad8d9b90f7142405b966290",
+ "version": "3.7.0",
+ "file": "Compliance-Scope-Setup-3.7.0.exe",
+ "size": 87815028,
+ "sha256": "70115f46df5c416cbb3e752c3463226947639ccfd87302a07c10a13d1234b7b1",
  "notes": {
-  "ar": "مركز التقارير (PDF وWord)، وسجل التعديلات، وجاهزية التفتيش، وسجل التفتيش وتقارير المراجعة، وتقارير مكافحة غسل الأموال المطلوبة، وقراءة ملفات PDF وWord، والبحث داخل المستندات، وتصدير المواعيد إلى Outlook، وفتح أسرع للبرنامج.",
-  "en": "Reports centre (PDF and Word), change log, inspection readiness, inspections and audit reports, required AML reports, reading PDF and Word files, search inside documents, Outlook export, and a faster start."
+  "ar": "تقييم مخاطر غسل الأموال المؤسسي، ومراقبة المعاملات من ملف، وتقييم العملاء بالنقاط، والعناية الواجبة لموردي الذهب، وقرارات المجلس واللجان، والتغييرات التشريعية، وملف الترخيص، ومدد حفظ السجلات، ومراجعة العقود ومقارنة النسخ وتغطية السياسات، وقراءة الملفات الممسوحة ضوئيًا، والمؤشرات عبر الزمن، وجودة البيانات، واختيار العينات، ورسائل المتابعة في Outlook، والملخص الأسبوعي في OneDrive، والدخول بخطوتين، وترتيب الرئيسية بحرية.",
+  "en": "Enterprise-wide AML risk assessment, transaction monitoring from a file, customer risk points, gold supplier due diligence, board and committee decisions, regulatory changes, the licensing file, record retention, contract review, version comparison and policy coverage, reading scanned files, KPIs over time, data quality, sampling, Outlook follow-up emails, a weekly summary in OneDrive, two-step sign-in, and a freely arranged home page."
  },
  "date": "2026-11-26",
- "sig": "YzmkRYvO3omdlM6bVP54+4cDUN5+3Sm1r9BBPrTjj+t0PP3XDjoS4p7jU4Ij4IzrgqnJcaj2xXTBfCBjihfiCA=="
+ "sig": "7gB+DG5cldEjAJ4YWPBI6x4lQUKCFuF+HJDGzc5hxT7T0PLCOpl3OwTXQ0GjTS/mBQ8Tns7pd2zD8szXUeogBA=="
 }
