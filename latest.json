@@ -1,13 +1,13 @@
 {
  "app": "compliance-scope",
- "version": "3.5.0",
- "file": "Compliance-Scope-Setup-3.5.0.exe",
- "size": 80076056,
- "sha256": "80ea20dc6d047790e52d0613da59c962d9eaee449f27d6e60f27fd9160378056",
+ "version": "3.6.0",
+ "file": "Compliance-Scope-Setup-3.6.0.exe",
+ "size": 81684452,
+ "sha256": "88f1ce60347c2160176b8a04040953e7f54c8e4caad8d9b90f7142405b966290",
  "notes": {
-  "ar": "رفع المستندات والعقود مع السجلات، واختيار مكان النسخ الاحتياطية، وموعد الرد على الشكاوى مع التنبيه، وفتح أنعم للبرنامج.",
-  "en": "Documents and contracts attached to records, choice of backup folder, complaint reply deadlines with alerts, and a smoother start."
+  "ar": "مركز التقارير (PDF وWord)، وسجل التعديلات، وجاهزية التفتيش، وسجل التفتيش وتقارير المراجعة، وتقارير مكافحة غسل الأموال المطلوبة، وقراءة ملفات PDF وWord، والبحث داخل المستندات، وتصدير المواعيد إلى Outlook، وفتح أسرع للبرنامج.",
+  "en": "Reports centre (PDF and Word), change log, inspection readiness, inspections and audit reports, required AML reports, reading PDF and Word files, search inside documents, Outlook export, and a faster start."
  },
  "date": "2026-11-26",
- "sig": "yqjWigxndGT3SEztsL/9UsvV0HtuqQu3AedjJNJmhic5VSEW3gA2QNAfC23dySj+cK4gzuB8wTIwBuxCEU4xBw=="
+ "sig": "YzmkRYvO3omdlM6bVP54+4cDUN5+3Sm1r9BBPrTjj+t0PP3XDjoS4p7jU4Ij4IzrgqnJcaj2xXTBfCBjihfiCA=="
 }
