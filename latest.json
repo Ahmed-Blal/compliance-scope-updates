@@ -1,0 +1,13 @@
+{
+ "app": "compliance-scope",
+ "version": "3.4.2",
+ "file": "Compliance-Scope-Setup-3.4.2.exe",
+ "size": 80018714,
+ "sha256": "683fc74c5c4510c6b1f59a3b1a79dd3c23da050f7de9dadb3c7380bd2570dbbe",
+ "notes": {
+  "ar": "تحديث تلقائي من مستودع الناشر على GitHub.",
+  "en": "Automatic updates from the publisher's GitHub repository."
+ },
+ "date": "2026-11-26",
+ "sig": "dRot++HkZpaiUy0U5le/BNG55IuvIYIrzdALySS4Hkw6qruyPAmmslUWS1WtLJWr4yFbvcy+/E/H4KNB/RGzDw=="
+}
