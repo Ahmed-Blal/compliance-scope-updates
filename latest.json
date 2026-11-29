@@ -1,13 +1,13 @@
 {
  "app": "compliance-scope",
- "version": "3.7.0",
- "file": "Compliance-Scope-Setup-3.7.0.exe",
- "size": 87815028,
- "sha256": "70115f46df5c416cbb3e752c3463226947639ccfd87302a07c10a13d1234b7b1",
+ "version": "3.8.0",
+ "file": "Compliance-Scope-Setup-3.8.0.exe",
+ "size": 88100849,
+ "sha256": "1e7415eb2f396160106f40d9b260f5ead04c049da470881a2ff5463623aefa84",
  "notes": {
-  "ar": "تقييم مخاطر غسل الأموال المؤسسي، ومراقبة المعاملات من ملف، وتقييم العملاء بالنقاط، والعناية الواجبة لموردي الذهب، وقرارات المجلس واللجان، والتغييرات التشريعية، وملف الترخيص، ومدد حفظ السجلات، ومراجعة العقود ومقارنة النسخ وتغطية السياسات، وقراءة الملفات الممسوحة ضوئيًا، والمؤشرات عبر الزمن، وجودة البيانات، واختيار العينات، ورسائل المتابعة في Outlook، والملخص الأسبوعي في OneDrive، والدخول بخطوتين، وترتيب الرئيسية بحرية.",
-  "en": "Enterprise-wide AML risk assessment, transaction monitoring from a file, customer risk points, gold supplier due diligence, board and committee decisions, regulatory changes, the licensing file, record retention, contract review, version comparison and policy coverage, reading scanned files, KPIs over time, data quality, sampling, Outlook follow-up emails, a weekly summary in OneDrive, two-step sign-in, and a freely arranged home page."
+  "ar": "صندوق القرارات وورقة القرار مع صاحب القرار من مصفوفة الصلاحيات، وربط السجلات ببعضها مع تحديثات مقترحة، والملف الموحد للعميل والطرف الخارجي والموظف، وخريطة المشاكل، وسجل الطلبات الواردة، وملف الموظفين، وسجل معالجة البيانات الشخصية، ومتطلبات النظام الجديد، والخطابات الجاهزة بالعربية والإنجليزية، ومقارنة التغطية التأمينية بقيمة الذهب، وتذكير مراجعة قوائم FATF، والنسخ الاحتياطية في OneDrive، والدخول بالبصمة أو PIN الجهاز (Windows Hello).",
+  "en": "A decision inbox and decision papers with the decision maker taken from the authority matrix, registers linked to each other with suggested updates, one-page files for customers, third parties and employees, a problem map, an incoming requests log, staff files, a record of personal data processing, system requirements, ready letters in Arabic and English, insurance cover against the value of the gold, FATF list review reminders, backups in OneDrive, and fingerprint or device PIN sign-in (Windows Hello)."
  },
- "date": "2026-11-26",
- "sig": "7gB+DG5cldEjAJ4YWPBI6x4lQUKCFuF+HJDGzc5hxT7T0PLCOpl3OwTXQ0GjTS/mBQ8Tns7pd2zD8szXUeogBA=="
+ "date": "2026-11-29",
+ "sig": "GINus6pZp8++G2ET1QmMLuLKohiDsCtSJVFwM+SyfdP4P5mvfTirfbF2V8tKUJY8P4IMjF7FQUagj/YBH0PgBA=="
 }
